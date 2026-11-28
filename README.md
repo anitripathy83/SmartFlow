@@ -5,8 +5,6 @@ SmartFlow is a Java Swing desktop application that simulates a four-way city jun
 that also gives **ambulances priority**. A built-in benchmark runs every strategy on identical traffic and shows
 how much waiting time the smart controller saves (typically 40-50% less delay, and ambulances about 60% faster).
 
-![Main window](docs/screenshot-main.png)
-
 ## Features
 
 - Animated top-down junction with cars, buses, trucks and ambulances, live traffic lights and road sensors
