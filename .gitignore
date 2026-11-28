@@ -1,0 +1,10 @@
+build/
+out/
+*.class
+data/
+logs/
+exports/
+.idea/
+*.iml
+.vscode/
+.DS_Store

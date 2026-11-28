@@ -1,0 +1,15 @@
+# SmartFlow scenario file
+# saved 2026-11-28 21:09
+name=Morning rush (N-S heavy)
+rate.NORTH=22.0
+rate.SOUTH=19.0
+rate.EAST=6.0
+rate.WEST=5.0
+ambulanceProbability=0.02
+seed=2026
+fixedGreen=20.0
+minGreen=6.0
+maxGreen=40.0
+benchmarkMinutes=30
+emergencyPriority=true
+strategy=ADAPTIVE

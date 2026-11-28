@@ -1,0 +1,15 @@
+# SmartFlow scenario file
+# saved 2026-11-28 21:09
+name=Stadium event (East surge)
+rate.NORTH=8.0
+rate.SOUTH=7.0
+rate.EAST=28.0
+rate.WEST=8.0
+ambulanceProbability=0.02
+seed=2026
+fixedGreen=20.0
+minGreen=6.0
+maxGreen=40.0
+benchmarkMinutes=30
+emergencyPriority=true
+strategy=ADAPTIVE

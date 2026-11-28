@@ -1,0 +1,5 @@
+# Deliberately broken file used to demonstrate exception handling
+name=Broken example
+rate.NORTH=12
+rate.SOUTH=twelve
+rate.EAST=10
